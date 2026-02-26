@@ -1,0 +1,109 @@
+/* Header */
+
+header{
+  
+  display: flex;
+  justify-content: space-between;
+  padding-right: 2rem;
+  padding-left: 2rem;
+  padding-top: 1.5rem;
+  width: 100%;
+}
+
+.Title{
+  display: flex;
+  align-items: center;
+  gap: 5%;
+  font-size: clamp(0.5rem, 1.5vw, 1.5rem);
+  width: 20%;
+}
+
+.Title p{
+  font-weight: bold;
+}
+
+.nav_btns{
+  width: 23%;
+}
+
+.nav_btns ul{
+  width: 100%;
+  list-style: none;
+  display: flex;
+  gap: 5%;
+}
+
+.nav_btns_list li{
+  white-space: nowrap;
+}
+
+
+/* Main */
+
+
+main{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-top: 18%;
+  align-items: center;
+}
+
+.content_input{
+  display: flex;
+  width: 30%;
+  align-content: center;
+}
+
+#input_principal{
+  border-style: none;
+  background-color: transparent;
+  font-size: clamp(0.5rem, 1.2vw, 1.2rem);
+  align-self: center;
+  width: 100%;
+  border: 2px solid #f1f1f1;
+  padding: 0.5rem;
+  border-radius: 0.8rem;
+} 
+
+#input_principal:focus{
+  outline: none;
+  border-color: #f1f1f1;
+}
+
+.content_cards{
+  display: flex;
+  gap: 10%;
+  width: 80%;
+  margin-top: 5%;
+  justify-content: center;
+}
+
+.content_cards_card{
+
+}
+
+#amazon{
+  width: 18%;
+  background-color: blue;
+}
+
+#mercado-livre{
+  width: 18%;
+  background-color: blue;
+}
+
+#kabum{
+  width: 18%;
+  background-color: blue;
+}
+
+#terabyte{
+  width: 18%;
+  background-color: blue;
+}
+
+#pichau{
+  width: 18%; 
+  background-color: blue;
+}
